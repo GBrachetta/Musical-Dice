@@ -2,7 +2,7 @@
 
 ![Original Edition](wireframes/readme/mozart-game-small.png)
 
-Go [here](https://gbrachetta.github.io/Musical-Dice/) for the live version.
+**The game has moved.** Play the new version at [dice.gbrachetta.com](https://dice.gbrachetta.com/). This repository holds the code of the original from 2020.
 
 # TABLE OF CONTENTS
 
@@ -300,7 +300,7 @@ Alternatively you can download the zipped file, decompress it and use your IDE o
 <a name="remote-deployment"></a>
 ## Live Version
 
-The live version of this website is hosted on [GitHub Pages](https://gbrachetta.github.io/Musical-Dice/) and will update as new commits occur.
+The original version was hosted on [GitHub Pages](https://gbrachetta.github.io/Musical-Dice/), which now redirects to the [new version](https://dice.gbrachetta.com/).
 
 The method used to deploy this website was as follows:
 
